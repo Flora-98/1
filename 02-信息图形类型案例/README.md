@@ -49,7 +49,7 @@
 ## CASE-0003 与独立方法专项
 - [CASE-0003｜World Motor Vehicles（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：保留在ISOTYPE专项目录，不在本目录重复存档。
 - [ISOTYPE方法库](../03-ISOTYPE信息图/README.md)
-- [Gestalt视觉组织原则](../04-Gestalt视觉组织原则/README.md)
+- [Gestalt视觉组织原则](../06-Gestalt视觉组织原则/README.md)
 
 ## 案例分析标准
 每个CASE均按A—E五维分析：A数据逻辑、B统计图形/计算、C视觉编码、D数据/信息架构、E视觉叙事。另记录设计效果、局限、可迁移方法、风格参数与理论回写。
