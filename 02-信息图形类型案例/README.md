@@ -28,7 +28,9 @@
 ![DutchCulture Buitengaats 2015 — 圆形分类与活动集合](https://www.catalogtree.net/images/DC-BG15-Circles-01.jpg?w=1866)
 
 - [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)
-- [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)（官方图像待补）
+![The Fortune 500 Cosmos — 企业圆形信息图](https://www.catalogtree.net/images/Fortune_02.jpg?w=1866)
+
+- [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)
 
 ### 04｜字母表型
 ![The Infographic Alphabet — 科学主题图例](https://images.squarespace-cdn.com/content/v1/5c584fca65019fdb54ff7ec9/d22aa220-647d-4223-bbb5-06da5e7ce740/Photosynthesis%2Bcopy%2B3D50aa.png)
