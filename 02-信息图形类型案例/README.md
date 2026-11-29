@@ -1,60 +1,69 @@
-# 02｜信息图形类型案例：17种市场表现形式
+# 02｜信息图形类型案例库
 
-本目录采用两个互不替代的分类维度：
-- **五种基础类型学**：唯一主归属，按主导数据/信息关系五选一。
-- **17种市场表现标签**：按作品外观、交付形式或使用场景多选，用于检索和制作参考。
+本目录的**唯一一级分类标准**与 `01-信息图形数据逻辑/` 完全一致：每件作品只能选择一个主导信息关系，归入以下五种类型之一。
 
-ISOTYPE已独立归入仓库根目录的03-ISOTYPE信息图，不是第18个市场标签。Gestalt原则也独立管理。
+1. **编年型**：以时间、事件先后、阶段或演变为主导。
+2. **层级型**：以等级、包含、父子、分支或决策层次为主导。
+3. **编目型**：以条目集合、分类、索引、目录或多维检索为主导。
+4. **字母表型**：以字母、符号序列或固定符号索引组织条目。
+5. **地理型**：以地点、区域、空间位置或地理关系为主导。
 
-## 本轮新增：10个基础类型案例
+> 过去的17种市场表现形式（时间轴、流程图、三维、词云、手稿等）不再作为一级类型，只能作为辅助检索标签。ISOTYPE与Gestalt仍是独立的方法/原则专项，不属于五种类型。
 
-本轮新增CASE-0004至CASE-0013，按五种基础类型各归档2项。案例文件集中存放于[五种基础类型案例](./五种基础类型案例/)，总索引见[案例索引.md](./案例索引.md)。
+## 五种类型与案例
 
-| 基础类型 | 案例1 | 案例2 |
-|---|---|---|
-| 编年型 | [The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md) | [My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md) |
-| 层级型 | [Visualization Decision System](./五种基础类型案例/02-层级型/CASE-0006-Visualization-Decision-System/分析.md) | [Food Pyramid / Figma参考条目](./五种基础类型案例/02-层级型/CASE-0007-Food-Pyramid-Figma-Reference/分析.md) |
-| 编目型 | [DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md) | [The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md) |
-| 字母表型 | [The Infographic Alphabet](./五种基础类型案例/04-字母表型/CASE-0010-The-Infographic-Alphabet/分析.md) | [The Alphabet Book](./五种基础类型案例/04-字母表型/CASE-0011-The-Alphabet-Book-Joe-Chung/分析.md) |
-| 地理图型 | [Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md) | [The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md) |
+### 01｜编年型
+![The Digital in Architecture — 时间轴项目图](https://pentagram-production.imgix.net/nullnullc27e2e92-e060-4f17-a04f-393f8b803af5/GL_SPACE10_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=313&q=80&rect=0%2C0%2C3000%2C1467&s=770cc35a94afeaeab342aeeb93871f08&w=640)
 
-> 分类说明：CASE-0007是Figma文章中的层级型概念参考，当前没有确认到一张独立Food Pyramid作品，因此保留为“参考条目”，不伪装成已核验的单件作品。CASE-0009与CASE-0013因官方文字资料有限，视觉变量和数据映射标注为待复核。
+- [CASE-0004｜The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md)
+- [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)
 
-## 原有案例入口
-- [CASE-0001｜Poetry Data Art](./11-文字可视化-Visualized-Text/案例/CASE-0001-Poetry-Data-Art/分析.md)：字母表型 × 文字可视化。
-- [CASE-0002｜Alphabet Topography](./16-三维型-3D/案例/CASE-0002-Alphabet-Topography/分析.md)：字母表型 × 三维型。
-- [CASE-0003｜世界机动车数量（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：编年型主归属，ISOTYPE方法专项。
-- [Gestalt｜Poetry Data Art视觉组织分析](../04-Gestalt视觉组织原则/05-案例分析/CASE-GESTALT-0001-Poetry-Data-Art.md)。
+### 02｜层级型
+![Visualization Decision System — 决策层级界面](https://the-roman.com/projects/infographics-decision-tree/assets/img/mac-book-preview.png)
 
-## 17个标签目录
-| 编号 | 标签 | 说明 |
-|---|---|---|
-| 01 | 混合型 Mixed Charts | 组合统计图表、图符与情境叙事 |
-| 02 | 文字型/列表型 Informational / List | 说明、清单、步骤或知识点的组织 |
-| 03 | 时间轴型 Timeline | 以时间或阶段序列作为主要表现形式 |
-| 04 | 示意图型 How-to | 解释结构、操作、步骤或原理 |
-| 05 | 流程图型 Process | 展示流程、节点、分支与反馈 |
-| 06 | 比较型 Comparison | 并置对象、指标或方案进行比较 |
-| 07 | 地标型 Location | 以地点、地标或空间参照组织信息 |
-| 08 | 图片式 Photo-graphic | 摄影图像与信息标注结合 |
-| 09 | 层级表现型 Hierarchical | 以视觉层级表现主次或包含关系 |
-| 10 | 单一图表型 Single Chart | 以单个统计图表为核心 |
-| 11 | 文字可视化 Visualized Text | 以文字形态、排列或编码承载信息 |
-| 12 | 解剖型 Anatomical | 展开对象内部结构、组成或部件关系 |
-| 13 | 视觉简历 Visual Resume | 个人经历、能力与履历的视觉化 |
-| 14 | 手稿型 Hand-drawn | 手绘语言作为主要表现形式 |
-| 15 | 编年编目复合型 Chronological + Categorical Hybrid | 同时呈现时间序列与类别组织 |
-| 16 | 三维型 3D | 以三维空间或立体结构表现信息 |
-| 17 | 词云型 Word Cloud | 以词项及其视觉权重形成词汇概览 |
+- [CASE-0006｜Visualization Decision System](./五种基础类型案例/02-层级型/CASE-0006-Visualization-Decision-System/分析.md)
+- [CASE-0007｜Food Pyramid / Figma参考条目](./五种基础类型案例/02-层级型/CASE-0007-Food-Pyramid-Figma-Reference/分析.md)（参考条目，非已核验的独立作品）
 
-## 统一归档规则
-每件作品只建立一个CASE目录与一份原图来源记录；若作品适合多个标签，其他标签索引以链接指向同一CASE，不复制文件。只有取得再发布权或属于可公开归档的素材才保存原图二进制。
+### 03｜编目型
+![DutchCulture Buitengaats 2015 — 圆形分类与活动集合](https://www.catalogtree.net/images/DC-BG15-Circles-01.jpg?w=1866)
 
-## 相关专项
-- [五种基础类型理论](../01-信息图形数据逻辑/README.md)
-- [ISOTYPE独立方法专项](../03-ISOTYPE信息图/README.md)
-- [统计图形分析](../03-统计图形分析/README.md)
+- [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)
+- [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)（官方图像待补）
+
+### 04｜字母表型
+![The Infographic Alphabet — 科学主题图例](https://images.squarespace-cdn.com/content/v1/5c584fca65019fdb54ff7ec9/d22aa220-647d-4223-bbb5-06da5e7ce740/Photosynthesis%2Bcopy%2B3D50aa.png)
+
+- [CASE-0001｜Poetry Data Art](./五种基础类型案例/04-字母表型/CASE-0001-Poetry-Data-Art/分析.md)
+- [CASE-0002｜Alphabet Topography](./五种基础类型案例/04-字母表型/CASE-0002-Alphabet-Topography/分析.md)
+- [CASE-0010｜The Infographic Alphabet](./五种基础类型案例/04-字母表型/CASE-0010-The-Infographic-Alphabet/分析.md)
+- [CASE-0011｜The Alphabet Book](./五种基础类型案例/04-字母表型/CASE-0011-The-Alphabet-Book-Joe-Chung/分析.md)
+
+### 05｜地理型
+![The United States of Birth Control — 美国主题地图图版](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.38.10.png?w=1008)
+
+- [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（项目截图待定位）
+- [CASE-0013｜The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md)
+
+## CASE-0003 与独立方法专项
+- [CASE-0003｜World Motor Vehicles（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：保留在ISOTYPE专项目录，不在本目录重复存档。
+- [ISOTYPE方法库](../03-ISOTYPE信息图/README.md)
 - [Gestalt视觉组织原则](../04-Gestalt视觉组织原则/README.md)
-- [案例分析模板](./案例分析模板.md)
-- [录入与知识回写规范](./案例录入与知识回写规范.md)
+
+## 案例分析标准
+每个CASE均按A—E五维分析：A数据逻辑、B统计图形/计算、C视觉编码、D数据/信息架构、E视觉叙事。另记录设计效果、局限、可迁移方法、风格参数与理论回写。
+
+## 图片与版权
+- 当前图片均为**官方页面远程引用**，便于在GitHub中查看；并非图片二进制已上传到本仓库。
+- 远程图片版权归原作者/发布机构所有。未经授权不下载、镜像或二次发布。
+- 对暂未找到确切原图的CASE，明确标注“待补图”，不使用无关图片代替。
+- 图片URL失效时，以CASE文档中的官方项目页为准。
+
+## 辅助标签与旧目录
+旧17类目录仅作为历史辅助标签材料保留，不再具有基础分类效力。所有新案例必须先归入五种基础类型，再选择0个或多个辅助标签。不得用“混合型”“时间轴型”“三维型”等替代五种主类型。
+
+相关文件：
 - [案例索引](./案例索引.md)
+- [案例分析模板](./案例分析模板.md)
+- [案例录入与知识回写规范](./案例录入与知识回写规范.md)
+- [案例图研究与归档核验说明](./案例图研究与归档核验说明.md)
+- [五种基础类型理论](../01-信息图形数据逻辑/README.md)
