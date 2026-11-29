@@ -1,6 +1,6 @@
 # Gestalt 案例｜Poetry Data Art 的视觉组织分析
 
-关联主案例：[CASE-0001｜Poetry Data Art](../../02-信息图形类型案例/11-文字可视化-Visualized-Text/案例/CASE-0001-Poetry-Data-Art/分析.md)
+关联主案例：[CASE-0001｜Poetry Data Art](../../02-信息图形类型案例/五种基础类型案例/04-字母表型/CASE-0001-Poetry-Data-Art/分析.md)
 
 ![Poetry Data Art：字母序列与重复花形](https://iibawards-prod.s3.amazonaws.com/projects/images/000/005/724/large.png?1664657095=)
 
