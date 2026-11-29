@@ -6,11 +6,25 @@
 
 ISOTYPE已独立归入仓库根目录的03-ISOTYPE信息图，不是第18个市场标签。Gestalt原则也独立管理。
 
-## 新增：可视化案例图与逐图分析
-- [CASE-0001｜Poetry Data Art](./11-文字可视化-Visualized-Text/案例/CASE-0001-Poetry-Data-Art/分析.md)：字母表型 × 文字可视化，含作品图和编码分析。
-- [CASE-0002｜Alphabet Topography](./16-三维型-3D/案例/CASE-0002-Alphabet-Topography/分析.md)：字母表型 × 三维型，含作品图和频率映射分析。
-- [CASE-0003｜世界机动车数量（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：历史图表、固定图符单位与时间比较。
-- [Gestalt｜Poetry Data Art视觉组织分析](../04-Gestalt视觉组织原则/05-案例分析/CASE-GESTALT-0001-Poetry-Data-Art.md)：相似、接近、连续组织与图底关系。
+## 本轮新增：10个基础类型案例
+
+本轮新增CASE-0004至CASE-0013，按五种基础类型各归档2项。案例文件集中存放于[五种基础类型案例](./五种基础类型案例/)，总索引见[案例索引.md](./案例索引.md)。
+
+| 基础类型 | 案例1 | 案例2 |
+|---|---|---|
+| 编年型 | [The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md) | [My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md) |
+| 层级型 | [Visualization Decision System](./五种基础类型案例/02-层级型/CASE-0006-Visualization-Decision-System/分析.md) | [Food Pyramid / Figma参考条目](./五种基础类型案例/02-层级型/CASE-0007-Food-Pyramid-Figma-Reference/分析.md) |
+| 编目型 | [DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md) | [The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md) |
+| 字母表型 | [The Infographic Alphabet](./五种基础类型案例/04-字母表型/CASE-0010-The-Infographic-Alphabet/分析.md) | [The Alphabet Book](./五种基础类型案例/04-字母表型/CASE-0011-The-Alphabet-Book-Joe-Chung/分析.md) |
+| 地理图型 | [Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md) | [The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md) |
+
+> 分类说明：CASE-0007是Figma文章中的层级型概念参考，当前没有确认到一张独立Food Pyramid作品，因此保留为“参考条目”，不伪装成已核验的单件作品。CASE-0009与CASE-0013因官方文字资料有限，视觉变量和数据映射标注为待复核。
+
+## 原有案例入口
+- [CASE-0001｜Poetry Data Art](./11-文字可视化-Visualized-Text/案例/CASE-0001-Poetry-Data-Art/分析.md)：字母表型 × 文字可视化。
+- [CASE-0002｜Alphabet Topography](./16-三维型-3D/案例/CASE-0002-Alphabet-Topography/分析.md)：字母表型 × 三维型。
+- [CASE-0003｜世界机动车数量（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：编年型主归属，ISOTYPE方法专项。
+- [Gestalt｜Poetry Data Art视觉组织分析](../04-Gestalt视觉组织原则/05-案例分析/CASE-GESTALT-0001-Poetry-Data-Art.md)。
 
 ## 17个标签目录
 | 编号 | 标签 | 说明 |
@@ -33,20 +47,8 @@ ISOTYPE已独立归入仓库根目录的03-ISOTYPE信息图，不是第18个市�
 | 16 | 三维型 3D | 以三维空间或立体结构表现信息 |
 | 17 | 词云型 Word Cloud | 以词项及其视觉权重形成词汇概览 |
 
-## 统一归档结构
-```text
-02-信息图形类型案例/
-├── 案例索引.md
-├── 案例分析模板.md
-├── 案例录入与知识回写规范.md
-├── 11-文字可视化-Visualized-Text/
-│   └── 案例/CASE-0001-Poetry-Data-Art/分析.md
-├── 16-三维型-3D/
-│   └── 案例/CASE-0002-Alphabet-Topography/分析.md
-└── ...其余标签目录
-```
-
-每张作品只建立一个CASE目录与一份原图来源记录；若作品适合多个标签，其他标签索引以链接指向同一CASE，不复制文件。只有取得再发布权或属于可公开归档的素材才保存原图二进制。
+## 统一归档规则
+每件作品只建立一个CASE目录与一份原图来源记录；若作品适合多个标签，其他标签索引以链接指向同一CASE，不复制文件。只有取得再发布权或属于可公开归档的素材才保存原图二进制。
 
 ## 相关专项
 - [五种基础类型理论](../01-信息图形数据逻辑/README.md)
