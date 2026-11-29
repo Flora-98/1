@@ -41,7 +41,7 @@
 ### 05｜地理型
 ![The United States of Birth Control — 美国主题地图图版](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.38.10.png?w=1008)
 
-- [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（项目截图待定位）
+- [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（官方互动项目页已定位；地图为交互内容，暂不以非对应图片代替）
 - [CASE-0013｜The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md)
 
 ## CASE-0003 与独立方法专项
