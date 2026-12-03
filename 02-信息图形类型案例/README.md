@@ -14,27 +14,22 @@
 
 ### 01｜编年型
 ![The Digital in Architecture — 时间轴项目图](https://pentagram-production.imgix.net/nullnullc27e2e92-e060-4f17-a04f-393f8b803af5/GL_SPACE10_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=313&q=80&rect=0%2C0%2C3000%2C1467&s=770cc35a94afeaeab342aeeb93871f08&w=640)
-
 - [CASE-0004｜The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md)
 - [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)
 
 ### 02｜层级型
 ![Visualization Decision System — 决策层级界面](https://the-roman.com/projects/infographics-decision-tree/assets/img/mac-book-preview.png)
-
 - [CASE-0006｜Visualization Decision System](./五种基础类型案例/02-层级型/CASE-0006-Visualization-Decision-System/分析.md)
 - [CASE-0007｜Food Pyramid / Figma参考条目](./五种基础类型案例/02-层级型/CASE-0007-Food-Pyramid-Figma-Reference/分析.md)（参考条目，非已核验的独立作品）
 
 ### 03｜编目型
 ![DutchCulture Buitengaats 2015 — 圆形分类与活动集合](https://www.catalogtree.net/images/DC-BG15-Circles-01.jpg?w=1866)
-
 - [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)
 ![The Fortune 500 Cosmos — 企业圆形信息图](https://www.catalogtree.net/images/Fortune_02.jpg?w=1866)
-
 - [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)
 
 ### 04｜字母表型
 ![The Infographic Alphabet — 科学主题图例](https://images.squarespace-cdn.com/content/v1/5c584fca65019fdb54ff7ec9/d22aa220-647d-4223-bbb5-06da5e7ce740/Photosynthesis%2Bcopy%2B3D50aa.png)
-
 - [CASE-0001｜Poetry Data Art](./五种基础类型案例/04-字母表型/CASE-0001-Poetry-Data-Art/分析.md)
 - [CASE-0002｜Alphabet Topography](./五种基础类型案例/04-字母表型/CASE-0002-Alphabet-Topography/分析.md)
 - [CASE-0010｜The Infographic Alphabet](./五种基础类型案例/04-字母表型/CASE-0010-The-Infographic-Alphabet/分析.md)
@@ -42,7 +37,6 @@
 
 ### 05｜地理图形型
 ![The United States of Birth Control — 美国主题地图图版](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.38.10.png?w=1008)
-
 - [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（官方互动项目页已定位；地图为交互内容，暂不以非对应图片代替）
 - [CASE-0013｜The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md)
 
@@ -54,6 +48,8 @@
 ## 案例分析与数据规范
 每个CASE按A—E五维分析：A数据逻辑、B统计图形/计算、C视觉编码、D数据/信息架构、E视觉叙事。另记录设计效果、局限、可迁移方法、风格参数与理论回写。
 - [案例分析模板](./案例分析模板.md)
+- [数据字典模板](./数据字典模板.md)
+- [原图来源记录模板](./原图来源记录模板.md)
 - [案例录入与知识回写规范](./案例录入与知识回写规范.md)
 - [数据层级与数据血缘规范](./数据层级与数据血缘规范.md)
 - [案例索引](./案例索引.md)
