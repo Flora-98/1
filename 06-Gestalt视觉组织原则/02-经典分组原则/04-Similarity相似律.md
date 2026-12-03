@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![相似性分组研究刺激图（Figure 2）](https://mdpi-res.com/vision/vision-06-00039/article_deploy/html/images/vision-06-00039-g002-550.jpg)
 - **案例档案**：[CASE-GESTALT-0005｜Similarity｜相似律](../04-案例分析/CASE-GESTALT-0005-Similarity-Grouping-Stimulus.md)
 - **图像性质**：学术研究刺激图（Figure 1A）；CC BY-NC 2.0
 - **主导证据**：Figure 1A以黑色与空心圆点形成点阵；共享填充特征的元素可被组织为同类。
