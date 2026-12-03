@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![Rubin花瓶图底反转案例](https://upload.wikimedia.org/wikipedia/commons/9/97/Face_or_vase_7741.svg)
 - **案例档案**：[CASE-GESTALT-0003｜Figure–Ground｜图形与背景关系](../04-案例分析/CASE-GESTALT-0003-Figure-Ground-Rubin-Vase.md)
 - **图像性质**：经典视觉知觉示例；CC BY-SA 3.0
 - **主导证据**：黑白图形可看作中央花瓶，也可看作左右相对的两张侧脸；共享轮廓切换归属。
