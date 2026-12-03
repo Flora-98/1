@@ -43,3 +43,10 @@
 Wagemans, J., et al. (2012). A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure-Ground Organization. Psychological Bulletin, 138(6), 1172–1217. https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/
 
 OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org/books/psychology/pages/5-6-gestalt-principles-of-perception
+
+
+## 10. 新增案例图与A—E分析
+- **案例档案**：[CASE-GESTALT-0010｜Parallelism｜平行组织原则](../04-案例分析/CASE-GESTALT-0010-Parallelism-Geometry-Diagram.md)
+- **图像性质**：教学几何示意图；CC BY-SA 4.0
+- **主导证据**：图中多条直线具有相同方向且不相交，截线展示其几何关系。
+- **分析口径**：A基本数据逻辑、B统计图形/统计方法/计算方式、C视觉编码、D数据/信息架构、E视觉叙事架构。无数据或无统计图时明确写“无”，不虚构数据集或计算。
