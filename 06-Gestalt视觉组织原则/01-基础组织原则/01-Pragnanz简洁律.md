@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![Prägnanz案例图](https://media.springernature.com/lw685/springer-static/image/art%3A10.3758%2Fs13423-023-02344-9/MediaObjects/13423_2023_2344_Fig6_HTML.png)
 - **案例档案**：[CASE-GESTALT-0002｜Prägnanz｜简洁律／良好形式律](../04-案例分析/CASE-GESTALT-0002-Pragnanz-Good-Form.md)
 - **图像性质**：学术综述概念图；CC BY 4.0（作者标注）
 - **主导证据**：图中并列极简眼形符号与细节丰富的眼睛素描，比较整体形式组织。
