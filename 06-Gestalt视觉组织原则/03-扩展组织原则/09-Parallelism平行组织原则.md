@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![平行线几何示意图](https://upload.wikimedia.org/wikipedia/commons/c/cc/Parallel_lines_demo.svg)
 - **案例档案**：[CASE-GESTALT-0010｜Parallelism｜平行组织原则](../04-案例分析/CASE-GESTALT-0010-Parallelism-Geometry-Diagram.md)
 - **图像性质**：教学几何示意图；CC BY-SA 4.0
 - **主导证据**：图中多条直线具有相同方向且不相交，截线展示其几何关系。
