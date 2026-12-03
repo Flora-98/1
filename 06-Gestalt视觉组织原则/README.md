@@ -42,3 +42,10 @@
 Wagemans, J., et al. (2012). A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure-Ground Organization. Psychological Bulletin, 138(6), 1172–1217. https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/
 
 OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org/books/psychology/pages/5-6-gestalt-principles-of-perception
+
+
+## 12项原则案例图进度
+- 已为12项工作分类逐项建立案例图与A—E五维分析档案，入口见[案例分析索引](./04-案例分析/README.md)。
+- 研究刺激、教学示意、建筑摄影与品牌标志已明确区分；这些材料用于解释知觉组织，不等同于12件统计信息图作品。
+- 动态原则（共同命运、同步）必须观看GIF/动态原始材料；静态截图不能替代动态证据。
+- 所有第三方图像均远程引用并记录来源/许可，不复制图片文件。
