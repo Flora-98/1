@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![对称律案例：泰姬陵正立面](https://upload.wikimedia.org/wikipedia/commons/c/c6/The_symmetrical_front_view_of_Taj_Mahal.jpg)
 - **案例档案**：[CASE-GESTALT-0008｜Symmetry｜对称律](../04-案例分析/CASE-GESTALT-0008-Symmetry-Taj-Mahal.md)
 - **图像性质**：建筑摄影/空间构成案例；CC BY-SA 4.0
 - **主导证据**：正面视角下中央穹顶与主入口位于中轴附近，左右塔楼和立面构件呈镜像对应关系。
