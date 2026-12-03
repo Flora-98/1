@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![共同区域分组研究刺激图（Figure 1F）](https://media.springernature.com/lw685/springer-static/image/art%3A10.3758%2Fs13414-011-0200-0/MediaObjects/13414_2011_200_Fig1_HTML.gif)
 - **案例档案**：[CASE-GESTALT-0011｜Common Region｜共同区域律](../04-案例分析/CASE-GESTALT-0011-Common-Region-Oval-Grouping.md)
 - **图像性质**：学术研究刺激图（Figure 1F）；CC BY-NC 2.0
 - **主导证据**：Figure 1F中小圆点分别被椭圆边界包围；同一椭圆内元素被组织成一组。
