@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![元素连接与轮廓追踪研究图（Figure 4）](https://media.springernature.com/lw685/springer-static/image/art%3A10.3758%2Fs13414-011-0200-0/MediaObjects/13414_2011_200_Fig4_HTML.gif)
 - **案例档案**：[CASE-GESTALT-0012｜Element Connectedness｜连通律](../04-案例分析/CASE-GESTALT-0012-Connectedness-Grouping-Stimulus.md)
 - **图像性质**：学术研究刺激图（Figure 1C）；CC BY-NC 2.0
 - **主导证据**：Figure 1C中圆形元素通过短线段直接相连；连接元素倾向于被知觉为同一组。
