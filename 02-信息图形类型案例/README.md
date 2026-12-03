@@ -16,17 +16,29 @@
 ![The Digital in Architecture — 时间轴项目图](https://pentagram-production.imgix.net/nullnullc27e2e92-e060-4f17-a04f-393f8b803af5/GL_SPACE10_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=313&q=80&rect=0%2C0%2C3000%2C1467&s=770cc35a94afeaeab342aeeb93871f08&w=640)
 - [CASE-0004｜The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md)
 - [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)
+![The Museum of the World — British Museum / Google Arts & Culture时间轴](https://th-thumbnailer.cdn-si-edu.com/JyXWg9wgR32b1pktCmz14kk1mU4%3D/fit-in/1072x0/https%3A/tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/34/03/3403cebd-1a5e-4054-9c67-1b65583a0be5/screen_shot_2020-12-30_at_41510_pm.png)
+- [CASE-0014｜The Museum of the World](./五种基础类型案例/01-编年型/CASE-0014-The-Museum-of-the-World/分析.md)
+![A Chart of Biography — Joseph Priestley, 1765](https://upload.wikimedia.org/wikipedia/commons/9/98/PriestleyChart.gif)
+- [CASE-0015｜A Chart of Biography](./五种基础类型案例/01-编年型/CASE-0015-Priestley-Chart-of-Biography/分析.md)
 
 ### 02｜层级型
 ![Visualization Decision System — 决策层级界面](https://the-roman.com/projects/infographics-decision-tree/assets/img/mac-book-preview.png)
 - [CASE-0006｜Visualization Decision System](./五种基础类型案例/02-层级型/CASE-0006-Visualization-Decision-System/分析.md)
 - [CASE-0007｜Food Pyramid / Figma参考条目](./五种基础类型案例/02-层级型/CASE-0007-Food-Pyramid-Figma-Reference/分析.md)（参考条目，非已核验的独立作品）
+![OneZoom — Tree of Life层级树](https://www.onezoom.org/OZtree/static/images/Screenshots/Life_spiral_IUCN.jpg)
+- [CASE-0016｜OneZoom Tree of Life Explorer](./五种基础类型案例/02-层级型/CASE-0016-OneZoom-Tree-of-Life/分析.md)
+![OrgOrgChart — Autodesk Research组织树动态项目](https://img.youtube.com/vi/mkJ-Uy5dt5g/hqdefault.jpg)
+- [CASE-0017｜OrgOrgChart](./五种基础类型案例/02-层级型/CASE-0017-OrgOrgChart/分析.md)
 
 ### 03｜编目型
 ![DutchCulture Buitengaats 2015 — 圆形分类与活动集合](https://www.catalogtree.net/images/DC-BG15-Circles-01.jpg?w=1866)
 - [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)
 ![The Fortune 500 Cosmos — 企业圆形信息图](https://www.catalogtree.net/images/Fortune_02.jpg?w=1866)
 - [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)
+![All the Data You Can Eat — WIRED食谱数据库信息图](https://www.catalogtree.net/images/WiredMagazine_01.jpg?w=1866)
+- [CASE-0018｜All the Data You Can Eat](./五种基础类型案例/03-编目型/CASE-0018-All-the-Data-You-Can-Eat/分析.md)
+![Frequently Occurring American Surnames — Top 1000](https://www.catalogtree.net/images/NEWWORK_01.jpg?w=1008)
+- [CASE-0019｜Frequently Occurring American Surnames](./五种基础类型案例/03-编目型/CASE-0019-Frequently-Occurring-American-Surnames/分析.md)
 
 ### 04｜字母表型
 ![The Infographic Alphabet — 科学主题图例](https://images.squarespace-cdn.com/content/v1/5c584fca65019fdb54ff7ec9/d22aa220-647d-4223-bbb5-06da5e7ce740/Photosynthesis%2Bcopy%2B3D50aa.png)
@@ -39,6 +51,10 @@
 ![The United States of Birth Control — 美国主题地图图版](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.38.10.png?w=1008)
 - [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（官方互动项目页已定位；地图为交互内容，暂不以非对应图片代替）
 - [CASE-0013｜The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md)
+![Minard's Map — Napoleon's Russian Campaign](https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png)
+- [CASE-0020｜Minard's Map of Napoleon's Russian Campaign](./五种基础类型案例/05-地理型/CASE-0020-Minards-Napoleons-March/分析.md)
+![Kröller Müller Museum sculpture garden map](https://www.catalogtree.net/images/20260716_0071.jpg?w=1866)
+- [CASE-0021｜Kröller Müller Map](./五种基础类型案例/05-地理型/CASE-0021-Kroller-Muller-Map/分析.md)
 
 ## CASE-0003 与独立方法专项
 - [CASE-0003｜World Motor Vehicles（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：保留在ISOTYPE专项目录，不在本目录重复存档。
