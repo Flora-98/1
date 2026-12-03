@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![共同命运动态边界实验GIF](https://supp.apa.org/psycarticles/supplemental/a0012729/XHP_Palmer_408_supp_commonFate_movingEdge.gif)
 - **案例档案**：[CASE-GESTALT-0009｜Common Fate｜共同命运律](../04-案例分析/CASE-GESTALT-0009-Common-Fate-Animated-Edge.md)
 - **图像性质**：心理物理实验动态刺激；APA期刊补充材料；版权状态依APA页面，仅外链
 - **主导证据**：补充材料并列移动边界、静止边界与反向运动条件；动画中边界与一侧纹理共享运动。
