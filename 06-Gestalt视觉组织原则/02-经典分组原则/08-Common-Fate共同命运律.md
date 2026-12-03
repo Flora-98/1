@@ -43,3 +43,10 @@
 Wagemans, J., et al. (2012). A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure-Ground Organization. Psychological Bulletin, 138(6), 1172–1217. https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/
 
 OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org/books/psychology/pages/5-6-gestalt-principles-of-perception
+
+
+## 10. 新增案例图与A—E分析
+- **案例档案**：[CASE-GESTALT-0009｜Common Fate｜共同命运律](../04-案例分析/CASE-GESTALT-0009-Common-Fate-Animated-Edge.md)
+- **图像性质**：心理物理实验动态刺激；APA期刊补充材料；版权状态依APA页面，仅外链
+- **主导证据**：补充材料并列移动边界、静止边界与反向运动条件；动画中边界与一侧纹理共享运动。
+- **分析口径**：A基本数据逻辑、B统计图形/统计方法/计算方式、C视觉编码、D数据/信息架构、E视觉叙事架构。无数据或无统计图时明确写“无”，不虚构数据集或计算。
