@@ -49,6 +49,6 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 ![元素连接与轮廓追踪研究图（Figure 4）](https://media.springernature.com/lw685/springer-static/image/art%3A10.3758%2Fs13414-011-0200-0/MediaObjects/13414_2011_200_Fig4_HTML.gif)
 - **案例档案**：[CASE-GESTALT-0012｜Element Connectedness｜连通律](../04-案例分析/CASE-GESTALT-0012-Connectedness-Grouping-Stimulus.md)
-- **图像性质**：学术研究刺激图（Figure 1C）；CC BY-NC 2.0
-- **主导证据**：Figure 1C中圆形元素通过短线段直接相连；连接元素倾向于被知觉为同一组。
+- **图像性质**：学术研究图解（Figure 4：轮廓路径追踪）；CC BY-NC 2.0
+- **主导证据**：Figure 4C以黄色高亮路径展示注意/标记沿连续轮廓逐步延展，辅助说明局部连接与路径追踪如何支持整体组织；经典连通律仍以元素直接连接为定义核心。
 - **分析口径**：A基本数据逻辑、B统计图形/统计方法/计算方式、C视觉编码、D数据/信息架构、E视觉叙事架构。无数据或无统计图时明确写“无”，不虚构数据集或计算。
