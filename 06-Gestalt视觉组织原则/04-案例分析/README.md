@@ -29,14 +29,14 @@ Gestalt原则不是信息图形类型。每件作品仍须在[五种基础类型
 | CASE-GESTALT-0002 | Prägnanz｜简洁律／良好形式律 | 学术综述概念图 | [打开分析](./CASE-GESTALT-0002-Pragnanz-Good-Form.md) |
 | CASE-GESTALT-0003 | Figure–Ground｜图形与背景关系 | 经典视觉知觉示例 | [打开分析](./CASE-GESTALT-0003-Figure-Ground-Rubin-Vase.md) |
 | CASE-GESTALT-0004 | Proximity｜接近律 | 学术研究刺激图（Figure 1B） | [打开分析](./CASE-GESTALT-0004-Proximity-Grouping-Stimulus.md) |
-| CASE-GESTALT-0005 | Similarity｜相似律 | 学术研究刺激图（Figure 1A） | [打开分析](./CASE-GESTALT-0005-Similarity-Grouping-Stimulus.md) |
+| CASE-GESTALT-0005 | Similarity｜相似律 | 学术研究刺激图（Pinna et al., 2022, Figure 2） | [打开分析](./CASE-GESTALT-0005-Similarity-Grouping-Stimulus.md) |
 | CASE-GESTALT-0006 | Good Continuation｜良好连续律 | 学术研究刺激图（Figure 2A） | [打开分析](./CASE-GESTALT-0006-Good-Continuation-Pathfinder.md) |
 | CASE-GESTALT-0007 | Closure｜闭合律 | 品牌标志/视觉符号案例 | [打开分析](./CASE-GESTALT-0007-Closure-WWF-Panda.md) |
 | CASE-GESTALT-0008 | Symmetry｜对称律 | 建筑摄影/空间构成案例 | [打开分析](./CASE-GESTALT-0008-Symmetry-Taj-Mahal.md) |
 | CASE-GESTALT-0009 | Common Fate｜共同命运律 | 心理物理实验动态刺激 | [打开分析](./CASE-GESTALT-0009-Common-Fate-Animated-Edge.md) |
 | CASE-GESTALT-0010 | Parallelism｜平行组织原则 | 教学几何示意图 | [打开分析](./CASE-GESTALT-0010-Parallelism-Geometry-Diagram.md) |
 | CASE-GESTALT-0011 | Common Region｜共同区域律 | 学术研究刺激图（Figure 1F） | [打开分析](./CASE-GESTALT-0011-Common-Region-Oval-Grouping.md) |
-| CASE-GESTALT-0012 | Element Connectedness｜连通律 | 学术研究刺激图（Figure 1C） | [打开分析](./CASE-GESTALT-0012-Connectedness-Grouping-Stimulus.md) |
+| CASE-GESTALT-0012 | Element Connectedness｜连通律 | 学术研究图解（Figure 4：轮廓路径追踪） | [打开分析](./CASE-GESTALT-0012-Connectedness-Grouping-Stimulus.md) |
 | CASE-GESTALT-0013 | Synchrony｜同步组织原则 | 心理物理实验动态刺激 | [打开分析](./CASE-GESTALT-0013-Synchrony-Flicker-Grouping.md) |
 
 **版权与证据说明**：图像均远程引用原始出版方/作者页面，不复制第三方图片文件；许可、作者和来源记录在单项档案中。APA补充材料的动态GIF需打开原始页面观看，静态截图不足以证明共同命运或同步组织。同步组织的实验解释仍有争议，故保留边界说明。
