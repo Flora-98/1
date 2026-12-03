@@ -20,16 +20,16 @@
 ![My 2020 in Data — 个人疫情时间轴](https://images.squarespace-cdn.com/content/v1/550de105e4b05c49fa2bba03/1606156481230-AWVJ38OQHGA3GMRSP7KA/gl_nyt_02.jpg)
 - [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)
 
-![The Museum of the World — British Museum / Google Arts & Culture时间轴](https://th-thumbnailer.cdn-si-edu.com/JyXWg9wgR32b1pktCmz14kk1mU4%3D/fit-in/1072x0/https%3A/tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/34/03/3403cebd-1a5e-4054-9c67-1b65583a0be5/screen_shot_2020-12-30_at_41510_pm.png)
+![The Museum of the World — British Museum / Google Arts & Culture时间轴](https://d3faj0w6aqatyx.cloudfront.net/uploads/2015/11/MOTW-Interactive-1600x1000.png)
 - [CASE-0014｜The Museum of the World](./五种基础类型案例/01-编年型/CASE-0014-The-Museum-of-the-World/分析.md)
 
 ![A Chart of Biography — Joseph Priestley, 1765](https://upload.wikimedia.org/wikipedia/commons/9/98/PriestleyChart.gif)
 - [CASE-0015｜A Chart of Biography](./五种基础类型案例/01-编年型/CASE-0015-Priestley-Chart-of-Biography/分析.md)
 
-![Getty Museum Collection Item Timeline — 馆藏作品流转时间轴](https://gbsugjinzgagocsvsljj.supabase.co/storage/v1/object/public/project-media/Getty%20Museum%20-%20Timeline/Getty%20Museum%20-%20Timeline%20-%2002.png)
+![Getty Museum Collection Item Timeline — 馆藏作品流转时间轴](https://accurat.it/_next/image?q=75&url=https%3A%2F%2Fgbsugjinzgagocsvsljj.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproject-media%2FGetty%2520Museum%2520-%2520Timeline%2FGetty%2520Museum%2520-%2520Timeline%2520-%252002.png&w=3840)
 - [CASE-0022｜Getty Museum Collection Item Timeline](./五种基础类型案例/01-编年型/CASE-0022-Getty-Museum-Collection-Item-Timeline/分析.md)
 
-![Pentagram Remixed — 合伙人加入时间轴](https://pentagram-production.imgix.net/8520fed8-24d4-4c4f-9516-a7a92314b3b4/nj_pentagramremixed_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=427&q=80&rect=%2C%2C%2C&s=bab4ff428544094434370ff5fd277230&w=640)
+![Pentagram Remixed — 合伙人加入时间轴](https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/f54be327797427.5636aed6aebbb.jpg)
 - [CASE-0023｜Pentagram Remixed](./五种基础类型案例/01-编年型/CASE-0023-Pentagram-Remixed/分析.md)
 
 ![MEET数字文化档案 — 年份与活动类别时间轴](https://gbsugjinzgagocsvsljj.supabase.co/storage/v1/object/public/project-media/MEET%20-%20Website%20and%20Archive%20Redesign/MEET%20-%20Website%20and%20Archive%20Redesign%20-%2003.png)
