@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![同步闪烁分组实验GIF](https://supp.apa.org/psycarticles/supplemental/a0012729/XHP_Palmer_408_supp_flickerSynchrony_staticEdge.gif)
 - **案例档案**：[CASE-GESTALT-0013｜Synchrony｜同步组织原则](../04-案例分析/CASE-GESTALT-0013-Synchrony-Flicker-Grouping.md)
 - **图像性质**：心理物理实验动态刺激；APA期刊补充材料；版权状态依APA页面，仅外链
 - **主导证据**：补充材料列出静态边界、闪烁边界与异步条件；同步变化与异步变化构成对照。
