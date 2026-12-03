@@ -13,9 +13,12 @@
 ## 五种类型与案例
 
 ### 01｜编年型
-![The Digital in Architecture — 时间轴项目图](https://pentagram-production.imgix.net/nullnullc27e2e92-e060-4f17-a04f-393f8b803af5/GL_SPACE10_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=313&q=80&rect=0%2C0%2C3000%2C1467&s=770cc35a94afeaeab342aeeb93871f08&w=640)
-- [CASE-0004｜The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md)
-- [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)
+- [CASE-0004｜The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md)（原项目图片链接失效；保留分析与官方项目来源）
+- [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)（原项目图片链接失效；保留分析与官方项目来源）
+![Getty Museum Collection Item Timeline — 作品流转时间轴](https://gbsugjinzgagocsvsljj.supabase.co/storage/v1/object/public/project-media/Getty%20Museum%20-%20Timeline/Getty%20Museum%20-%20Timeline%20-%2002.png)
+- [CASE-0022｜Getty Museum Collection Item Timeline](./五种基础类型案例/01-编年型/CASE-0022-Getty-Museum-Collection-Item-Timeline/分析.md)
+![Pentagram Remixed — 合伙人加入年份时间轴](https://pentagram-production.imgix.net/8520fed8-24d4-4c4f-9516-a7a92314b3b4/nj_pentagramremixed_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=427&q=80&rect=%2C%2C%2C&s=bab4ff428544094434370ff5fd277230&w=640)
+- [CASE-0023｜Pentagram Remixed](./五种基础类型案例/01-编年型/CASE-0023-Pentagram-Remixed/分析.md)
 ![The Museum of the World — British Museum / Google Arts & Culture时间轴](https://th-thumbnailer.cdn-si-edu.com/JyXWg9wgR32b1pktCmz14kk1mU4%3D/fit-in/1072x0/https%3A/tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/34/03/3403cebd-1a5e-4054-9c67-1b65583a0be5/screen_shot_2020-12-30_at_41510_pm.png)
 - [CASE-0014｜The Museum of the World](./五种基础类型案例/01-编年型/CASE-0014-The-Museum-of-the-World/分析.md)
 ![A Chart of Biography — Joseph Priestley, 1765](https://upload.wikimedia.org/wikipedia/commons/9/98/PriestleyChart.gif)
