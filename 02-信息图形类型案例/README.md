@@ -32,10 +32,10 @@
 ![Pentagram Remixed — 合伙人加入时间轴](https://mir-s3-cdn-cf.behance.net/project_modules/max_632_webp/f54be327797427.5636aed6aebbb.jpg)
 - [CASE-0023｜Pentagram Remixed](./五种基础类型案例/01-编年型/CASE-0023-Pentagram-Remixed/分析.md)
 
-![MEET数字文化档案 — 年份与活动类别时间轴](https://gbsugjinzgagocsvsljj.supabase.co/storage/v1/object/public/project-media/MEET%20-%20Website%20and%20Archive%20Redesign/MEET%20-%20Website%20and%20Archive%20Redesign%20-%2003.png)
+![MEET数字文化档案 — 年份与活动类别时间轴](https://accurat.it/_next/image?q=75&url=https%3A%2F%2Fgbsugjinzgagocsvsljj.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproject-media%2FMEET%2520-%2520Website%2520and%2520Archive%2520Redesign%2FMEET%2520-%2520Website%2520and%2520Archive%2520Redesign%2520-%252003.png&w=3840)
 - [CASE-0024｜MEET Website and Archive Redesign](./五种基础类型案例/01-编年型/CASE-0024-MEET-Website-and-Archive-Redesign/分析.md)
 
-![Broken Promises — 内容违规数据叙事矩阵](https://gbsugjinzgagocsvsljj.supabase.co/storage/v1/object/public/project-media/Tech%20Transparency%20Project%20-%20Broken%20Promises/Tech%20Transparency%20Project%20-%20Broken%20Promises%20-%2005.png)
+![Broken Promises — 内容违规数据叙事矩阵](https://accurat.it/_next/image?q=75&url=https%3A%2F%2Fgbsugjinzgagocsvsljj.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fproject-media%2FTech%2520Transparency%2520Project%2520-%2520Broken%2520Promises%2FTech%2520Transparency%2520Project%2520-%2520Broken%2520Promises%2520-%252005.png&w=3840)
 - [CASE-0025｜Broken Promises](./五种基础类型案例/01-编年型/CASE-0025-Broken-Promises/分析.md)（边界型：时间组织叙事，色块矩阵编码条目与类别）
 
 ### 02｜层级型
