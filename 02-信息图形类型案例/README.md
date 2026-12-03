@@ -14,10 +14,10 @@
 
 ### 01｜编年型
 
-![The Digital in Architecture — 建筑数字设计史时间轴](https://pentagram-production.imgix.net/nullnullc27e2e92-e060-4f17-a04f-393f8b803af5/GL_SPACE10_03.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=313&q=80&rect=0%2C0%2C3000%2C1467&s=770cc35a94afeaeab342aeeb93871f08&w=640)
+![The Digital in Architecture — 建筑数字设计史时间轴](https://images.squarespace-cdn.com/content/v1/550de105e4b05c49fa2bba03/1577980080485-SGYS2C87TE6NLBHJKJTW/05%2BGL_SPACE10_2019_016.jpg?format=1500w)
 - [CASE-0004｜The Digital in Architecture](./五种基础类型案例/01-编年型/CASE-0004-The-Digital-in-Architecture/分析.md)
 
-![My 2020 in Data — 个人疫情时间轴](https://pentagram-production.imgix.net/5434955b-9e71-42d8-b078-24fae93aa121/gl_nyt_02.jpg?auto=compress%2Cformat&crop=1&fit=crop&fit=min&fm=jpg&h=427&q=80&rect=0%2C0%2C3000%2C2001&s=5a30b1e61db9b56f4ac6d032e817472a&w=640)
+![My 2020 in Data — 个人疫情时间轴](https://images.squarespace-cdn.com/content/v1/550de105e4b05c49fa2bba03/1606156481230-AWVJ38OQHGA3GMRSP7KA/gl_nyt_02.jpg)
 - [CASE-0005｜My 2020 in Data (So Far)](./五种基础类型案例/01-编年型/CASE-0005-My-2020-in-Data-So-Far/分析.md)
 
 ![The Museum of the World — British Museum / Google Arts & Culture时间轴](https://th-thumbnailer.cdn-si-edu.com/JyXWg9wgR32b1pktCmz14kk1mU4%3D/fit-in/1072x0/https%3A/tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/34/03/3403cebd-1a5e-4054-9c67-1b65583a0be5/screen_shot_2020-12-30_at_41510_pm.png)
