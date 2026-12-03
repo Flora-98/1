@@ -49,6 +49,6 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 ![相似性分组研究刺激图（Figure 2）](https://mdpi-res.com/vision/vision-06-00039/article_deploy/html/images/vision-06-00039-g002-550.jpg)
 - **案例档案**：[CASE-GESTALT-0005｜Similarity｜相似律](../04-案例分析/CASE-GESTALT-0005-Similarity-Grouping-Stimulus.md)
-- **图像性质**：学术研究刺激图（Figure 1A）；CC BY-NC 2.0
-- **主导证据**：Figure 1A以黑色与空心圆点形成点阵；共享填充特征的元素可被组织为同类。
+- **图像性质**：学术研究刺激图（Pinna et al., 2022, Figure 2）；CC BY 4.0
+- **主导证据**：Figure 2展示白色相似元素形成方形或菱形整体，并从黑色点阵背景中分离；相同视觉特征把分散元素组织成一个形。
 - **分析口径**：A基本数据逻辑、B统计图形/统计方法/计算方式、C视觉编码、D数据/信息架构、E视觉叙事架构。无数据或无统计图时明确写“无”，不虚构数据集或计算。
