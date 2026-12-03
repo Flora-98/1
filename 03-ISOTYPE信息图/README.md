@@ -2,6 +2,12 @@
 
 ISOTYPE（International System of Typographic Picture Education）作为独立的视觉表达方法与社会信息传播系统管理，不作为五种基础信息图形类型之一，也不作为02目录的市场表现标签。
 
+## 核心文档
+- [00 概念与方法](./00-ISOTYPE概念与方法.md)
+- [01 历史脉络与文献核验](./01-历史脉络与文献核验.md)
+- [02 图符语言与数量编码规范](./02-图符语言与数量编码规范.md)
+- [04 设计实践与质量检查](./04-设计实践与质量检查.md)
+
 ## 研究内容
 - 历史背景、理论来源与关键实践者
 - 图像符号词汇的标准化与语义一致性
@@ -26,6 +32,9 @@ ISOTYPE（International System of Typographic Picture Education）作为独立�
 03-ISOTYPE信息图/
 ├── README.md
 ├── 00-ISOTYPE概念与方法.md
+├── 01-历史脉络与文献核验.md
+├── 02-图符语言与数量编码规范.md
+├── 04-设计实践与质量检查.md
 ├── 案例索引.md
 └── 案例/
     └── CASE-XXXX-作品名/
