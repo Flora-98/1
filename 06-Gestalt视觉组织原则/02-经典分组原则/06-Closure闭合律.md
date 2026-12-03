@@ -46,6 +46,8 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 
 ## 10. 新增案例图与A—E分析
+
+![WWF熊猫标志演变图](https://assets.worldwildlife.org/www-prd/graphics/panda-logo-evolution-invis.png)
 - **案例档案**：[CASE-GESTALT-0007｜Closure｜闭合律](../04-案例分析/CASE-GESTALT-0007-Closure-WWF-Panda.md)
 - **图像性质**：品牌标志/视觉符号案例；© WWF；商标受保护，仅外链展示，不改动
 - **主导证据**：官方演变图展示熊猫标志不同阶段；黑色块面、白色留白与局部轮廓构成可辨认的熊猫形象。
