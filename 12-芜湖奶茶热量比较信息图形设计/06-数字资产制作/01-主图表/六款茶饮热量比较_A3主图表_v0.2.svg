@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3508" height="4961" viewBox="0 0 3508 4961">
+<defs>
+  <style>
+    text{font-family:"Noto Sans CJK SC","Source Han Sans SC","Microsoft YaHei",sans-serif;fill:#26332E}
+    .muted{fill:#5A655F}.tiny{font-size:29px}.small{font-size:34px}.body{font-size:39px}
+    .brand{font-size:54px;font-weight:700;letter-spacing:2px}
+    .title{font-size:112px;font-weight:800;letter-spacing:1px}
+    .subtitle{font-size:48px}.value{font-size:49px;font-weight:700;font-variant-numeric:tabular-nums}
+    .product{font-size:41px;font-weight:600}.capacity{font-size:31px;fill:#5A655F}
+    .axis{font-size:29px;fill:#5A655F}.rule{stroke:#D8D8CE;stroke-width:3}
+    .bar{stroke:#26332E;stroke-width:4}.note{font-size:28px;fill:#5A655F}
+  </style>
+</defs>
+<rect width="3508" height="4961" fill="#F7F5EF"/>
+<!-- shared-scale reference grid: placed behind all six bars -->
+<g transform="translate(142 132)" stroke="#D9DCD5" stroke-width="2" opacity="0.8">
+  <line x1="680" y1="770" x2="680" y2="2375"/>
+  <line x1="943.636" y1="770" x2="943.636" y2="2375"/>
+  <line x1="1207.273" y1="770" x2="1207.273" y2="2375"/>
+  <line x1="1470.909" y1="770" x2="1470.909" y2="2375"/>
+  <line x1="1734.545" y1="770" x2="1734.545" y2="2375"/>
+  <line x1="1998.182" y1="770" x2="1998.182" y2="2375"/>
+  <line x1="2130" y1="770" x2="2130" y2="2375"/>
+</g>
+<g transform="translate(142 132)">
+  <text class="small muted" x="0" y="0">芜湖茶饮观察 · 数据资料图</text>
+  <text class="title" x="0" y="155">一杯茶饮有多少热量？</text>
+  <text class="subtitle" x="3" y="238">芜湖茶百道与古茗六款饮品比较</text>
+  <rect x="0" y="292" width="3224" height="94" rx="12" fill="#E9E7DE"/>
+  <text class="body" x="28" y="353" font-weight="700">第三方公开页面热量记录　/　非品牌官方营养承诺　/　非芜湖门店实测</text>
+  <text class="small muted" x="0" y="455">六款饮品的公开页面记录仅作资料性对照。各来源的配方、杯型及甜度/冰量条件不完全一致，</text>
+  <text class="small muted" x="0" y="505">不代表同条件实验结果；容量按来源页面原样呈现，不进行每100 ml热量比较。</text>
+
+  <text class="brand" x="0" y="690">01　茶百道</text>
+  <line class="rule" x1="0" y1="730" x2="3224" y2="730"/>
+  <g transform="translate(0 0)">
+    <text class="product" x="0" y="835">杨枝甘露</text><text class="capacity" x="0" y="887">容量记录：475–650 ml</text>
+    <rect class="bar" x="680" y="795" width="1002" height="66" rx="8" fill="#E99A4A"/>
+    <text class="value" x="2250" y="846">380 kcal</text>
+    <text class="note" x="680" y="920">热量值未明确对应范围内哪一杯型</text>
+  </g>
+  <g>
+    <text class="product" x="0" y="1090">鲜奶茉莉奶绿</text><text class="capacity" x="0" y="1142">容量记录：475–600 ml</text>
+    <rect class="bar" x="680" y="1050" width="527" height="66" rx="8" fill="#D2C36B"/>
+    <text class="value" x="2250" y="1101">200 kcal</text>
+    <text class="note" x="680" y="1175">来源未完整说明甜度条件；热量未按杯型拆分</text>
+  </g>
+  <g>
+    <text class="product" x="0" y="1345">豆乳玉麒麟</text><text class="capacity" x="0" y="1397">容量记录：475–650 ml</text>
+    <rect class="bar" x="680" y="1305" width="1345" height="66" rx="8" fill="#C95645"/>
+    <text class="value" x="2250" y="1356">510 kcal</text>
+    <text class="note" x="680" y="1430">热量值未明确对应范围内哪一杯型</text>
+  </g>
+
+  <text class="brand" x="0" y="1635">02　古茗</text>
+  <line class="rule" x1="0" y1="1675" x2="3224" y2="1675"/>
+  <g>
+    <text class="product" x="0" y="1780">云岭茉莉</text><text class="capacity" x="0" y="1832">容量记录：500–645 ml</text>
+    <rect class="bar" x="680" y="1740" width="382" height="66" rx="8" fill="#559FA8"/>
+    <text class="value" x="2250" y="1791">约145 kcal</text>
+    <text class="note" x="680" y="1865">约145 kcal未明确对应500 ml中杯或645 ml大杯</text>
+  </g>
+  <g>
+    <text class="product" x="0" y="2035">轻体果蔬瓶</text><text class="capacity" x="0" y="2087">容量记录：500 ml（中杯）</text>
+    <rect class="bar" x="680" y="1995" width="369" height="66" rx="8" fill="#3B82A0"/>
+    <text class="value" x="2250" y="2046">140 kcal</text>
+    <text class="note" x="680" y="2120">第三方页面值；甜度/冰量适用条件未充分说明</text>
+  </g>
+  <g>
+    <text class="product" x="0" y="2290">树番茄维C果蔬瓶</text><text class="capacity" x="0" y="2342">容量记录：500 ml（中杯）</text>
+    <rect class="bar" x="680" y="2250" width="438" height="66" rx="8" fill="#79B7A5"/>
+    <line x1="1118" y1="2283" x2="1133" y2="2283" stroke="#26332E" stroke-width="12"/>
+    <line x1="1118" y1="2263" x2="1118" y2="2303" stroke="#26332E" stroke-width="5"/>
+    <line x1="1133" y1="2263" x2="1133" y2="2303" stroke="#26332E" stroke-width="5"/>
+    <text class="value" x="2250" y="2301">166–172 kcal</text>
+    <text class="note" x="680" y="2375">页面记载500 ml、少冰、默认糖样品；未取得完整检测报告</text>
+  </g>
+
+  <g transform="translate(680 2555)">
+    <text class="small muted" x="0" y="0">整杯热量记录（kcal）</text>
+    <line x1="0" y1="45" x2="1450" y2="45" stroke="#A8ADA6" stroke-width="3"/>
+    <line x1="0" y1="35" x2="0" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="0" y="100" text-anchor="middle">0</text><line x1="263.6363636363636" y1="35" x2="263.6363636363636" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="263.6363636363636" y="100" text-anchor="middle">100</text><line x1="527.2727272727273" y1="35" x2="527.2727272727273" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="527.2727272727273" y="100" text-anchor="middle">200</text><line x1="790.9090909090909" y1="35" x2="790.9090909090909" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="790.9090909090909" y="100" text-anchor="middle">300</text><line x1="1054.5454545454545" y1="35" x2="1054.5454545454545" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="1054.5454545454545" y="100" text-anchor="middle">400</text><line x1="1318.1818181818182" y1="35" x2="1318.1818181818182" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="1318.1818181818182" y="100" text-anchor="middle">500</text>
+    <line x1="1450" y1="35" x2="1450" y2="58" stroke="#A8ADA6" stroke-width="3"/><text class="axis" x="1450" y="100" text-anchor="end">550</text>
+  </g>
+
+  <rect x="0" y="2785" width="3224" height="3" fill="#D8D8CE"/>
+  <text class="brand" x="0" y="2900">数据说明</text>
+  <text class="small" x="0" y="2980">六款热量均为C级第三方网页记录，不是品牌官方保证值，也不是芜湖门店实测或同条件实验结果。</text>
+  <text class="small" x="0" y="3040">部分产品热量未明确对应具体杯型；容量按来源原样呈现，因此不进行每100 ml热量比较。</text>
+  <text class="small" x="0" y="3100">云岭茉莉约145 kcal未明确对应500 ml或645 ml；树番茄维C果蔬瓶166–172 kcal为页面记录范围。</text>
+  <text class="small" x="0" y="3160">树番茄页面提及500 ml、少冰、默认糖样品送检，但未提供完整检测报告。实际规格及在售情况以芜湖门店为准。</text>
+
+  <text class="brand" x="0" y="3350">数据来源</text>
+  <text class="tiny" x="0" y="3420">S01 茶百道·杨枝甘露　nckfhsm.com/products/yang-zhi-gan-lu-25361</text>
+  <text class="tiny" x="0" y="3470">S02 茶百道·鲜奶茉莉奶绿　nckfhsm.com/products/xian-nai-mo-li-nai-lv-25376</text>
+  <text class="tiny" x="0" y="3520">S03 茶百道·豆乳玉麒麟　nckfhsm.com/products/dou-ru-yu-qi-lin</text>
+  <text class="tiny" x="0" y="3570">S04 古茗·云岭茉莉　nckfhsm.com/zh-tw/products/yun-ling-mo-li</text>
+  <text class="tiny" x="0" y="3620">S05 古茗·轻体果蔬瓶　nckfhsm.com/zh-tw/products/qing-ti-guo-shu-ping</text>
+  <text class="tiny" x="0" y="3670">S06 古茗·树番茄维C果蔬瓶　nckfhsm.com/products/shu-fan-qie-wei-c-guo-shu-ping</text>
+  <text class="tiny muted" x="0" y="3790">插画区域暂留白：待逐款核对并取得可用的原始高清产品参考图后制作。</text>
+  <text class="tiny muted" x="0" y="3840">本文件为阶段08主图表底稿 v0.2，尚非最终成品；需完成插画、排版试读与输出测试。</text>
+</g>
+</svg>
