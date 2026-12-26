@@ -73,13 +73,13 @@
 ![Kröller Müller Museum sculpture garden map](https://www.catalogtree.net/images/20260716_0071.jpg?w=1866)
 - [CASE-0021｜Kröller Müller Map](./五种基础类型案例/05-地理型/CASE-0021-Kroller-Muller-Map/分析.md)
 
-![MODIS热岛强度地图：三城市四季白天](${fig})
+![MODIS热岛强度地图：三城市四季白天](https://html.rhhz.net/yyqxxb/html/PIC/yyqxxb-24-4-484-2.jpg)
 - [CASE-0026｜芜湖城市热岛效应（MODIS图2）](./五种基础类型案例/05-地理型/CASE-0026-Wuhu-Urban-Heat-Island-MODIS/分析.md)（论文原图远程引用；版权许可状态待确认）
 
 ## CASE-0003 与独立方法专项
 - [CASE-0003｜World Motor Vehicles（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：保留在ISOTYPE专项目录，不在本目录重复存档。
 - [ISOTYPE方法库](../03-ISOTYPE信息图/README.md)
-- [Gestalt视觉组织原则](../06-Gestalt视觉组织原则/README.md)
+- [Gestalt视觉组织原则](../05-Gestalt视觉组织原则/README.md)
 
 ## 案例分析与数据规范
 每个CASE按案例分析模板执行：唯一基础主归属、反事实判型、A—E五维、逐图证据表、设计批判、风格参数、数据层级与血缘。事实、推断与未知必须分开记录。
