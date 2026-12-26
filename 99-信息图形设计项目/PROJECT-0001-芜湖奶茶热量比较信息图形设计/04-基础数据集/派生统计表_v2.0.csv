@@ -1,0 +1,7 @@
+metric_id,product_name,brand,metric,value,unit,calculation_or_status,source_dataset_id
+L2-01,杨枝甘露,茶百道,kcal_per_100ml,,kcal/100ml,不可计算：热量未与容量范围内具体杯型对应,L1-DRINKS-v2
+L2-02,鲜奶茉莉奶绿,茶百道,kcal_per_100ml,,kcal/100ml,不可计算：热量未与容量范围内具体杯型对应,L1-DRINKS-v2
+L2-03,豆乳玉麒麟,茶百道,kcal_per_100ml,,kcal/100ml,不可计算：热量未与容量范围内具体杯型对应,L1-DRINKS-v2
+L2-04,云岭茉莉,古茗,kcal_per_100ml,,kcal/100ml,不可计算：约145kcal未明确对应500ml或645ml,L1-DRINKS-v2
+L2-05,轻体果蔬瓶,古茗,kcal_per_100ml,,kcal/100ml,暂不计算：页面未充分说明140kcal对应的甜度/冰量配方，待补证,L1-DRINKS-v2
+L2-06,树番茄维C果蔬瓶,古茗,kcal_per_100ml,,kcal/100ml,暂不计算：热量为166–172kcal范围，当前不将区间简化为单值,L1-DRINKS-v2
