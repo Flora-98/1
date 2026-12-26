@@ -1,7 +1,0 @@
-dataset_id,data_level,source_dataset_id,record_id,brand,product_name,drink_category,volume_min_ml,volume_max_ml,volume_exact_ml,energy_min_kcal,energy_max_kcal,energy_display_kcal,energy_is_estimate,serving_or_recipe_note,evidence_level,source_id,source_url,collection_date,uncertainty_note
-WHTEA-L0,L0,RAW_EXTERNAL,S01,茶百道,杨枝甘露,水果奶茶,475,650,,380,380,约380,TRUE,页面常见点单为大杯全糖少冰并含西柚西米；热量计算器按点单估算,C,S01,https://www.nckfhsm.com/products/yang-zhi-gan-lu-25361,2026-12-25,容量为范围；热量为第三方页面估算记录，未证明对应范围内某一杯型
-WHTEA-L0,L0,RAW_EXTERNAL,S02,茶百道,鲜奶茉莉奶绿,奶茶,475,600,,200,200,约200,TRUE,页面点单记录中5分糖较常见,C,S02,https://www.nckfhsm.com/products/xian-nai-mo-li-nai-lv-25376,2026-12-25,容量为范围；甜度偏好样本不代表官方标准配方
-WHTEA-L0,L0,RAW_EXTERNAL,S03,茶百道,豆乳玉麒麟,豆乳奶茶,475,650,,510,510,约510,TRUE,页面点单记录中常规糖全糖少冰较常见,C,S03,https://www.nckfhsm.com/products/dou-ru-yu-qi-lin,2026-12-25,容量为范围；页面热量为第三方记录/估算
-WHTEA-L0,L0,RAW_EXTERNAL,S04,古茗,云岭茉莉,鲜奶茶,500,645,,145,145,约145,TRUE,页面常见点单为大杯少冰五分甜默认糖,C,S04,https://www.nckfhsm.com/zh-tw/products/yun-ling-mo-li,2026-12-25,145 kcal未明确对应中杯500 ml或大杯645 ml；不得计算每100 ml热量
-WHTEA-L0,L0,RAW_EXTERNAL,S05,古茗,轻体果蔬瓶,果蔬茶饮,500,500,500,140,140,140,FALSE,中杯500 ml；默认糖选项,C,S05,https://www.nckfhsm.com/th/products/qing-ti-guo-shu-ping,2026-12-25,第三方页面记录；页面标注容量仅供参考且实际以门店出杯为准
-WHTEA-L0,L0,RAW_EXTERNAL,S06,古茗,树番茄维C果蔬瓶,果蔬茶饮,500,500,500,166,172,166–172,FALSE,中杯500 ml；页面说明500 ml少冰默认糖规格样品,C,S06,https://www.nckfhsm.com/products/shu-fan-qie-wei-c-guo-shu-ping,2026-12-25,热量按范围保留；不将单次样品说明扩大解释为官方全部批次检测

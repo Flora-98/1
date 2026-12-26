@@ -1,7 +1,0 @@
-record_id,dataset_id,data_level,brand,product_name,category,size_label,volume_min_ml,volume_max_ml,energy_min_kcal,energy_max_kcal,energy_basis,sweetness_or_order_basis,kcal_per_100ml,evidence_status,source_id,source_url,uncertainty_note
-TBD-YZGL,L1-DRINKS-v2,L1,茶百道,杨枝甘露,水果茶/奶盖类饮品,容量范围475-650ml,475,650,380,380,第三方页面热量计算器/营养信息,页面常见点单为大杯全糖少冰；热量未按杯型拆分,,,C,S01,https://www.nckfhsm.com/products/yang-zhi-gan-lu-25361,热量值未明确对应范围内哪一杯型；不可计算每100ml
-TBD-XNMLNL,L1-DRINKS-v2,L1,茶百道,鲜奶茉莉奶绿,奶茶,容量范围475-600ml,475,600,200,200,第三方页面热量计算器/营养信息,页面常见点单为大杯5分糖少冰；热量未按杯型拆分,,,C,S02,https://www.nckfhsm.com/products/xian-nai-mo-li-nai-lv-25376,热量值未明确对应范围内哪一杯型；甜度适用条件不充分；不可计算每100ml
-TBD-DRYQL,L1-DRINKS-v2,L1,茶百道,豆乳玉麒麟,豆乳茶,容量范围475-650ml,475,650,510,510,第三方页面热量计算器/营养信息,页面常见点单为大杯常规糖全糖少冰；热量未按杯型拆分,,,C,S03,https://www.nckfhsm.com/products/dou-ru-yu-qi-lin,热量值未明确对应范围内哪一杯型；不可计算每100ml
-GM-YLMJ,L1-DRINKS-v2,L1,古茗,云岭茉莉,茉莉鲜奶茶,容量范围500-645ml,500,645,145,145,第三方默认配方热量记录,默认配方估算；页面常见大杯少冰五分甜但热量未指明杯型,,,C,S04,https://www.nckfhsm.com/zh-tw/products/yun-ling-mo-li,145为约数且未明确对应500ml或645ml；不可计算每100ml
-GM-QTGSP,L1-DRINKS-v2,L1,古茗,轻体果蔬瓶,果蔬饮品,中杯500ml,500,500,140,140,第三方产品页营养信息,甜度/冰量适用条件未充分说明,,,C,S05,https://www.nckfhsm.com/zh-tw/products/qing-ti-guo-shu-ping,第三方页面值；未提供完整检测报告
-GM-SFQWCGSP,L1-DRINKS-v2,L1,古茗,树番茄维C果蔬瓶,果蔬饮品,中杯500ml,500,500,166,172,第三方产品页营养信息/样品说明,500ml少冰默认糖规格样品单次送检说明,,,C,S06,https://www.nckfhsm.com/products/shu-fan-qie-wei-c-guo-shu-ping,页面未附完整检测报告；保留热量范围
