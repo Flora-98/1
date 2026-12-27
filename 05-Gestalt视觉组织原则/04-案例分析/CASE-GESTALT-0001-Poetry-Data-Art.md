@@ -4,6 +4,9 @@
 
 ![Poetry Data Art：字母序列与重复花形](https://iibawards-prod.s3.amazonaws.com/projects/images/000/005/724/large.png?1664657095=)
 
+## 图像权利状态
+- 作品版权归STUDIO ANTZÉE/创作者所有；未见该作品图像的明确开放许可。此处仅远程引用，不复制或再发布原图。
+
 ## 案例性质
 这是对真实信息设计作品的 Gestalt 应用分析，不是知觉实验，也不将作品作者未公开的设计意图当作事实。
 
