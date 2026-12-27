@@ -41,7 +41,8 @@
 ### 02｜层级型
 ![Visualization Decision System — 决策层级界面](https://the-roman.com/projects/infographics-decision-tree/assets/img/mac-book-preview.png)
 - [CASE-0006｜Visualization Decision System](./五种基础类型案例/02-层级型/CASE-0006-Visualization-Decision-System/分析.md)
-- [CASE-0007｜Food Pyramid / Figma参考条目](./五种基础类型案例/02-层级型/CASE-0007-Food-Pyramid-Figma-Reference/分析.md)（参考条目，非已核验的独立作品）
+![USDA Food Guide Pyramid — 1992年美国农业部食品指南金字塔](https://upload.wikimedia.org/wikipedia/commons/0/04/Food_Guide_Pyramid-_A_Guide_to_Daily_Food_Choices_-_NARA_-_5710010.jpg)
+- [CASE-0007｜USDA Food Guide Pyramid（1992）](./五种基础类型案例/02-层级型/CASE-0007-USDA-Food-Guide-Pyramid-1992/分析.md)（NARA馆藏原图，公有领域）
 ![OneZoom — Tree of Life层级树](https://www.onezoom.org/OZtree/static/images/Screenshots/Life_spiral_IUCN.jpg)
 - [CASE-0016｜OneZoom Tree of Life Explorer](./五种基础类型案例/02-层级型/CASE-0016-OneZoom-Tree-of-Life/分析.md)
 ![OrgOrgChart — Autodesk Research组织树动态项目](https://img.youtube.com/vi/mkJ-Uy5dt5g/hqdefault.jpg)
@@ -51,6 +52,7 @@
 ![DutchCulture Buitengaats 2015 — 圆形分类与活动集合](https://www.catalogtree.net/images/DC-BG15-Circles-01.jpg?w=1866)
 - [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)
 ![The Fortune 500 Cosmos — 企业圆形信息图](https://www.catalogtree.net/images/Fortune_02.jpg?w=1866)
+![The Fortune 500 Cosmos — Fortune Magazine纸本跨页实物图](https://www.catalogtree.net/images/Fortune_02b.jpg?w=918)
 - [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)
 ![All the Data You Can Eat — WIRED食谱数据库信息图](https://www.catalogtree.net/images/WiredMagazine_01.jpg?w=1866)
 - [CASE-0018｜All the Data You Can Eat](./五种基础类型案例/03-编目型/CASE-0018-All-the-Data-You-Can-Eat/分析.md)
@@ -58,23 +60,36 @@
 - [CASE-0019｜Frequently Occurring American Surnames](./五种基础类型案例/03-编目型/CASE-0019-Frequently-Occurring-American-Surnames/分析.md)
 
 ### 04｜字母表型
-![The Infographic Alphabet — 科学主题图例](https://images.squarespace-cdn.com/content/v1/5c584fca65019fdb54ff7ec9/d22aa220-647d-4223-bbb5-06da5e7ce740/Photosynthesis%2Bcopy%2B3D50aa.png)
+![Poetry Data Art — 诗歌中字母频次花朵图](https://iibawards-prod.s3.amazonaws.com/projects/images/000/005/724/large.png?1664657095=)
 - [CASE-0001｜Poetry Data Art](./五种基础类型案例/04-字母表型/CASE-0001-Poetry-Data-Art/分析.md)
+![Alphabet Topography — 字母频率地形图](https://www.thisiscolossal.com/wp-content/uploads/2012/02/alphabet-2.jpg)
 - [CASE-0002｜Alphabet Topography](./五种基础类型案例/04-字母表型/CASE-0002-Alphabet-Topography/分析.md)
-- [CASE-0010｜The Infographic Alphabet](./五种基础类型案例/04-字母表型/CASE-0010-The-Infographic-Alphabet/分析.md)
+![The Infographic Alphabet — 光合作用主题图](https://images.squarespace-cdn.com/content/v1/5c584fca65019fdb54ff7ec9/d22aa220-647d-4223-bbb5-06da5e7ce740/Photosynthesis%2Bcopy%2B3D50aa.png)
+- [CASE-0010｜The Infographic Alphabet](./五种基础类型案例/04-字母表型/CASE-0010-The-Infographic-Alphabet/分析.md)（创作者标注WIP）
+![The Alphabet Book — Joe Chung识字率激光切割字母书](https://flamegame.studio/_next/image?q=75&url=%2Fimages%2Fprojects%2Falphabet-book%2Falphabet-book.jpg&w=3840)
 - [CASE-0011｜The Alphabet Book](./五种基础类型案例/04-字母表型/CASE-0011-The-Alphabet-Book-Joe-Chung/分析.md)
 
 ### 05｜地理图形型
-![The United States of Birth Control — 美国主题地图图版](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.38.10.png?w=1008)
-- [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（官方互动项目页已定位；地图为交互内容，暂不以非对应图片代替）
+- [CASE-0012｜Arctic Tern Migration](./五种基础类型案例/05-地理型/CASE-0012-Arctic-Tern-Migration/分析.md)（Audubon官方交互地图；无独立静态图版，不以无关图片代替）
+![The United States of Birth Control — 项目整体版面](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.38.10.png?w=1008)
+![The United States of Birth Control — 美国地图细节](https://www.catalogtree.net/images/Screen%20Shot%202018-12-19%20at%2011.39.53.png?w=1008)
 - [CASE-0013｜The United States of Birth Control](./五种基础类型案例/05-地理型/CASE-0013-The-United-States-of-Birth-Control/分析.md)
 ![Minard's Map — Napoleon's Russian Campaign](https://upload.wikimedia.org/wikipedia/commons/2/29/Minard.png)
 - [CASE-0020｜Minard's Map of Napoleon's Russian Campaign](./五种基础类型案例/05-地理型/CASE-0020-Minards-Napoleons-March/分析.md)
-![Kröller Müller Museum sculpture garden map](https://www.catalogtree.net/images/20260716_0071.jpg?w=1866)
+![Kröller Müller Museum sculpture garden map局部](https://www.catalogtree.net/images/20260716_0071.jpg?w=1866)
+![Kröller Müller Museum折页地图展开图](https://www.catalogtree.net/images/20260716_0062.jpg?w=1866)
 - [CASE-0021｜Kröller Müller Map](./五种基础类型案例/05-地理型/CASE-0021-Kroller-Muller-Map/分析.md)
 
 ![MODIS热岛强度地图：三城市四季白天](https://html.rhhz.net/yyqxxb/html/PIC/yyqxxb-24-4-484-2.jpg)
-- [CASE-0026｜芜湖城市热岛效应（MODIS图2）](./五种基础类型案例/05-地理型/CASE-0026-Wuhu-Urban-Heat-Island-MODIS/分析.md)（论文原图远程引用；版权许可状态待确认）
+- [CASE-0026｜芜湖城市热岛效应（MODIS图2）](./五种基础类型案例/05-地理型/CASE-0026-Wuhu-Urban-Heat-Island-MODIS/分析.md)（论文原图远程引用；许可未确认；只远程引用）
+
+## 作品数量与图片状态
+
+- 五种基础类型正式案例：25个。
+- 当前可嵌入、且与对应作品匹配的案例图：26张（远程引用，不代表已将图片文件保存到仓库）。
+- CASE-0008 DutchCulture Buitengaats 2015：保留官方项目页与年度报告PDF入口；旧图像直链不稳定，不计入静态案例图。
+- CASE-0012 Arctic Tern Migration：保留Audubon官方交互地图入口；无独立静态图版，不计入静态案例图。
+- CASE-0010 The Infographic Alphabet：创作者仍标注WIP，档案如实保留其进行中状态。
 
 ## CASE-0003 与独立方法专项
 - [CASE-0003｜World Motor Vehicles（ISOTYPE）](../03-ISOTYPE信息图/案例/CASE-0003-World-Motor-Vehicles/分析.md)：保留在ISOTYPE专项目录，不在本目录重复存档。
