@@ -6,7 +6,7 @@ ISOTYPE（International System of Typographic Picture Education）作为独立�
 - [00 概念与方法](./00-ISOTYPE概念与方法.md)
 - [01 历史脉络与文献核验](./01-历史脉络与文献核验.md)
 - [02 图符语言与数量编码规范](./02-图符语言与数量编码规范.md)
-- [04 设计实践与质量检查](./04-设计实践与质量检查.md)
+- [04 设计实践与质量检查](./03-设计实践与质量检查.md)
 
 ## 研究内容
 - 历史背景、理论来源与关键实践者
@@ -34,7 +34,7 @@ ISOTYPE（International System of Typographic Picture Education）作为独立�
 ├── 00-ISOTYPE概念与方法.md
 ├── 01-历史脉络与文献核验.md
 ├── 02-图符语言与数量编码规范.md
-├── 04-设计实践与质量检查.md
+├── 03-设计实践与质量检查.md
 ├── 案例索引.md
 └── 案例/
     └── CASE-XXXX-作品名/
