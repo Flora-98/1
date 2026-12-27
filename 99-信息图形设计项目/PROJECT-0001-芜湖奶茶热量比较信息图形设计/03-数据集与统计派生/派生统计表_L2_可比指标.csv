@@ -1,3 +1,0 @@
-dataset_id,data_level,source_dataset_id,record_id,brand,product_name,metric,value,unit,formula_or_method,interpretation_note
-WHTEA-L2,L2,WHTEA-L0,S05,古茗,轻体果蔬瓶,kcal_per_100ml,28.0,kcal/100ml,140/500*100,容量和热量均为同页明确的中杯规格记录；计算值为第三方数据派生
-WHTEA-L2,L2,WHTEA-L0,S06,古茗,树番茄维C果蔬瓶,kcal_per_100ml,33.2–34.4,kcal/100ml,(166/500*100)至(172/500*100),保留热量区间并按相同500ml容量计算；不将区间压成单值
