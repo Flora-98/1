@@ -6,7 +6,7 @@ ISOTYPE（International System of Typographic Picture Education）作为独立�
 - [00 概念与方法](./00-ISOTYPE概念与方法.md)
 - [01 历史脉络与文献核验](./01-历史脉络与文献核验.md)
 - [02 图符语言与数量编码规范](./02-图符语言与数量编码规范.md)
-- [04 设计实践与质量检查](./03-设计实践与质量检查.md)
+- [03 设计实践与质量检查](./03-设计实践与质量检查.md)
 
 ## 研究内容
 - 历史背景、理论来源与关键实践者
@@ -22,8 +22,8 @@ ISOTYPE（International System of Typographic Picture Education）作为独立�
 ## 真实性判定
 仅使用图标不等于ISOTYPE。至少应核查图像符号是否构成系统化词汇、是否标准化重复、是否承担数量或社会事实表达、是否有可靠历史来源。现代作品可标记为“受ISOTYPE启发”，不可直接冒充历史ISOTYPE作品。
 
-## 历史案例候选
-- [原ISOTYPE案例候选清单](../02-信息图形类型案例/02-ISOTYPE案例.md)（兼容保留，逐项待馆藏记录核验）
+## 已核验历史案例
+- [ISOTYPE正式案例索引](./案例索引.md)（当前5个正式CASE）
 - [University of Reading / Isotype Revisited馆藏](https://isotyperevisited.org/isotype-collection/index.php)
 - [Isotype Revisited](https://isotyperevisited.org/)
 
