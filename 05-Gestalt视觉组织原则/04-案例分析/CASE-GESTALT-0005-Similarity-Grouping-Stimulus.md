@@ -1,15 +1,15 @@
 # Gestalt案例｜Similarity｜相似律
 
-> CASE-GESTALT-0005 ｜ 学术研究刺激图（Figure 1A）
+> CASE-GESTALT-0005 ｜ 学术研究刺激图（Pinna et al., 2022, Figure 2）
 
 ![Gestalt原则实验图](https://mdpi-res.com/vision/vision-06-00039/article_deploy/html/images/vision-06-00039-g002-550.jpg)
 
 ## 基本信息
 - **案例名称**：Similarity｜相似律
-- **作者/机构**：Pieter R. Roelfsema、Roos Houtkamp
-- **年份**：2011
-- **原始来源**：[来源页面](https://www.mdpi.com/2411-5150/6/3/39)
-- **图像版权/许可**：CC BY 4.0，作者 Pinna、Porcheddu、Skilters；按原文许可署名
+- **作者/机构**：Baingio Pinna、Daniele Porcheddu、Jurgis Skilters
+- **年份**：2022（2022-06-28正式发表）
+- **原始来源**：[Pinna、Porcheddu与Skilters（2022）论文页面](https://www.mdpi.com/2411-5150/6/3/39)
+- **图像版权/许可**：CC BY 4.0；按论文页面署名并链接许可协议
 - **图像处理**：仅远程引用原始图像，未复制第三方图片文件。
 
 ## 图面证据
@@ -40,8 +40,8 @@
 ## 设计效果与可迁移方法
 - 将该原则落实为可见的空间、形态、边界或时间线索，并确保线索与信息语义一致。
 - 在不同屏幕、缩放、灰度与色觉条件下复核；没有实测时只做定性描述，不填写伪精确数值。
-- 本案例属于“学术研究刺激图（Figure 1A）”，不得将教学/实验刺激、建筑摄影或品牌标志误称为统计信息图作品。
+- 本案例属于“学术研究刺激图（Pinna et al., 2022, Figure 2）”，不得将教学/实验刺激、建筑摄影或品牌标志误称为统计信息图作品。
 
 ## 参考文献与原始材料
-- [原始材料/项目页面](https://link.springer.com/article/10.3758/s13414-011-0200-0)
+- Pinna, B., Porcheddu, D., & Skilters, J. (2022). *Similarity and Dissimilarity in Perceptual Organization: On the Complexity of the Gestalt Principle of Similarity*. Vision, 6(3), 39. [论文原文](https://www.mdpi.com/2411-5150/6/3/39). DOI: [10.3390/vision6030039](https://doi.org/10.3390/vision6030039).
 - Wagemans, J., et al. (2012). *A Century of Gestalt Psychology in Visual Perception: I. Perceptual Grouping and Figure-Ground Organization*. Psychological Bulletin, 138(6), 1172–1217. https://pmc.ncbi.nlm.nih.gov/articles/PMC3482144/
