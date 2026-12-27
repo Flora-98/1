@@ -9,7 +9,7 @@
 - **作者/机构**：Pieter R. Roelfsema、Roos Houtkamp
 - **年份**：2011（在线发表于2011-09-08）
 - **原始来源**：[Roelfsema & Houtkamp, Incremental grouping of image elements in vision](https://link.springer.com/article/10.3758/s13414-011-0200-0)
-- **开放获取说明**：论文标注为开放获取；图片仍应按原文页面的具体权利声明使用，当前档案只远程引用，不复制图像文件。
+- **图像版权/许可**：论文在PMC元数据中标记为CC BY-NC（当前元数据未显示具体版本号）；本档案仅远程引用，不复制图像文件。非商业许可不等于可任意改编或商业再发布。
 - **图像对应**：Figure 4，尤其Figure 4A—C；原档案误标为Figure 1C，现已修正。
 - **核验状态**：图号、图注和作者信息已对照论文全文核实。
 
