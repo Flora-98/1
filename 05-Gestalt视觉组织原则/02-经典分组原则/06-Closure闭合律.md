@@ -48,7 +48,7 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 ## 10. 新增案例图与A—E分析
 
 ![Kanizsa三角形闭合/主观轮廓示例](https://upload.wikimedia.org/wikipedia/commons/5/55/Kanizsa_triangle.svg)
-- **案例档案**：[CASE-GESTALT-0007｜Closure｜闭合律](../04-案例分析/CASE-GESTALT-0007-Closure-WWF-Panda.md)
-- **图像性质**：品牌标志/视觉符号案例；© WWF；商标受保护，仅外链展示，不改动
-- **主导证据**：官方演变图展示熊猫标志不同阶段；黑色块面、白色留白与局部轮廓构成可辨认的熊猫形象。
+- **案例档案**：[CASE-GESTALT-0007｜Closure｜闭合律](../04-案例分析/CASE-GESTALT-0007-Closure-Kanizsa-Triangle.md)
+- **图像性质**：经典视觉知觉刺激图；Wikimedia Commons文件页标注CC BY-SA 3.0（另提供GFDL）；署名Fibonacci并保留来源链接。
+- **主导证据**：三个缺口圆盘与分段线条没有实际绘制完整三角形，但观者通常会知觉到中央完整的明亮三角形轮廓；这是闭合/主观轮廓的经典示例。
 - **分析口径**：A基本数据逻辑、B统计图形/统计方法/计算方式、C视觉编码、D数据/信息架构、E视觉叙事架构。无数据或无统计图时明确写“无”，不虚构数据集或计算。
