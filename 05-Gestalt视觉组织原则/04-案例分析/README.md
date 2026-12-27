@@ -31,7 +31,7 @@ Gestalt原则不是信息图形类型。每件作品仍须在[五种基础类型
 | CASE-GESTALT-0004 | Proximity｜接近律 | 学术研究刺激图（Figure 1B） | [打开分析](./CASE-GESTALT-0004-Proximity-Grouping-Stimulus.md) |
 | CASE-GESTALT-0005 | Similarity｜相似律 | 学术研究刺激图（Pinna et al., 2022, Figure 2） | [打开分析](./CASE-GESTALT-0005-Similarity-Grouping-Stimulus.md) |
 | CASE-GESTALT-0006 | Good Continuation｜良好连续律 | 学术研究刺激图（Figure 2A） | [打开分析](./CASE-GESTALT-0006-Good-Continuation-Pathfinder.md) |
-| CASE-GESTALT-0007 | Closure｜闭合律 | Kanizsa三角形经典知觉示例 | [打开分析](./CASE-GESTALT-0007-Closure-WWF-Panda.md) |
+| CASE-GESTALT-0007 | Closure｜闭合律 | Kanizsa三角形经典知觉示例 | [打开分析](./CASE-GESTALT-0007-Closure-Kanizsa-Triangle.md) |
 | CASE-GESTALT-0008 | Symmetry｜对称律 | 建筑摄影/空间构成案例 | [打开分析](./CASE-GESTALT-0008-Symmetry-Taj-Mahal.md) |
 | CASE-GESTALT-0009 | Common Fate｜共同命运律 | 2008边缘—区域分组实验动态刺激 | [打开分析](./CASE-GESTALT-0009-Common-Fate-Animated-Edge.md) |
 | CASE-GESTALT-0010 | Parallelism｜平行组织原则 | 教学几何示意图 | [打开分析](./CASE-GESTALT-0010-Parallelism-Geometry-Diagram.md) |
