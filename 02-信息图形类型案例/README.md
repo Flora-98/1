@@ -49,8 +49,7 @@
 - [CASE-0017｜OrgOrgChart](./五种基础类型案例/02-层级型/CASE-0017-OrgOrgChart/分析.md)
 
 ### 03｜编目型
-![DutchCulture Buitengaats 2015 — 圆形分类与活动集合](https://www.catalogtree.net/images/DC-BG15-Circles-01.jpg?w=1866)
-- [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)
+- [CASE-0008｜DutchCulture Buitengaats 2015](./五种基础类型案例/03-编目型/CASE-0008-DutchCulture-Buitengaats-2015/分析.md)（官方项目页与[2015年度报告PDF](https://dutchculture.nl/sites/default/files/atoms/files/DutchCulture-Buitengaats-2015-NEW_0.pdf)；旧图像直链不稳定，故不嵌入）
 ![The Fortune 500 Cosmos — 企业圆形信息图](https://www.catalogtree.net/images/Fortune_02.jpg?w=1866)
 ![The Fortune 500 Cosmos — Fortune Magazine纸本跨页实物图](https://www.catalogtree.net/images/Fortune_02b.jpg?w=918)
 - [CASE-0009｜The Fortune 500 Cosmos](./五种基础类型案例/03-编目型/CASE-0009-The-Fortune-500-Cosmos/分析.md)
