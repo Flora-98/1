@@ -88,7 +88,7 @@
 
 - 五种基础类型正式案例：25个。
 - 当前可嵌入、且与对应作品匹配的案例图：28张（远程引用，不代表已将图片文件保存到仓库）。
-- CASE-0008 DutchCulture Buitengaats 2015：已恢复Catalogtree官方项目页的圆形分类图和地图图版；年度报告PDF保留为补充来源。
+- CASE-0008 DutchCulture Buitengaats 2015：Catalogtree官方项目页的圆形分类图和地图图版均已恢复并计入图片数；年度报告PDF保留为补充来源。
 - CASE-0012 Arctic Tern Migration：保留Audubon官方交互地图入口；无独立静态图版，不计入静态案例图。
 - CASE-0010 The Infographic Alphabet：创作者仍标注WIP，档案如实保留其进行中状态。
 
