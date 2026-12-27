@@ -49,6 +49,6 @@ OpenStax, Psychology, 5.6 Gestalt Principles of Perception: https://openstax.org
 
 ![良好连续律路径追踪刺激图（Figure 2A）](https://media.springernature.com/lw685/springer-static/image/art%3A10.3758%2Fs13414-011-0200-0/MediaObjects/13414_2011_200_Fig2_HTML.gif)
 - **案例档案**：[CASE-GESTALT-0006｜Good Continuation｜良好连续律](../04-案例分析/CASE-GESTALT-0006-Good-Continuation-Pathfinder.md)
-- **图像性质**：学术研究刺激图（Figure 2A）；CC BY-NC 2.0
+- **图像性质**：学术研究刺激图（Figure 2A）；CC BY-NC（PMC元数据未显示具体版本号）
 - **主导证据**：Figure 2A以多个局部方向元素组成弯曲路径，箭头标示沿曲线连续排列的元素。
 - **分析口径**：A基本数据逻辑、B统计图形/统计方法/计算方式、C视觉编码、D数据/信息架构、E视觉叙事架构。无数据或无统计图时明确写“无”，不虚构数据集或计算。
